@@ -5,7 +5,7 @@
 [![Documentation Status](https://readthedocs.org/projects/quimb/badge/?version=latest)]()
 [![Vermersch Paper](http://joss.theoj.org/papers/10.21105/joss.00819/status.svg)]()
 [![PyPI](https://img.shields.io/pypi/v/quimb?color=teal)]() -->
-[![Doc](https://img.shields.io/badge/Doc-dev-green.svg)](https://quobly-sw.github.io/SpinPulse)
+[![Doc](https://img.shields.io/badge/Doc-dev-green.svg)](https://spinpulse.quobly.io)
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
 [![arXiv](https://img.shields.io/badge/arXiv-2601.10435-b31b1b.svg)](https://arxiv.org/abs/2601.10435)
 
@@ -114,5 +114,5 @@ Tutorials <customapi/tutorials/index_simple>
 
 API Reference <autoapi/spin_pulse/index>
 
-Github <https://github.com/quobly-sw/SpinPulse>
+Github <https://github.com/Quobly/SpinPulse>
 ```

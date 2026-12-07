@@ -18,8 +18,8 @@ Need to see with Matthieu and sortware team for conda installation.
 **Installing the version directly from github**
 
 ```bash
-    git clone https://github.com/quobly-sw/SpinPulse.git
-    cd spin-pulse
+    git clone https://github.com/Quobly/SpinPulse.git
+    cd SpinPulse
     pip install .
 ```
 
