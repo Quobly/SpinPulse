@@ -1,6 +1,6 @@
 <img src="https://github.com/Quobly/SpinPulse/raw/main/assets/SpinPulse.png" width=200>
 
-[![Doc](https://img.shields.io/badge/Doc-dev-green.svg)](https://quobly-sw.github.io/SpinPulse)
+[![Doc](https://img.shields.io/badge/Doc-dev-green.svg)](https://spinpulse.quobly.io)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![arXiv](https://img.shields.io/badge/arXiv-2601.10435-b31b1b.svg)](https://arxiv.org/abs/2601.10435)
 
@@ -21,11 +21,11 @@ You can install **SpinPulse** by running the following command from the root of 
     pip install spin-pulse
 ```
 
-For more information consult the [installation documentation](https://quobly-sw.github.io/SpinPulse/customapi/installation/index.html) page.
+For more information consult the [installation documentation](https://spinpulse.quobly.io/customapi/installation/index.html) page.
 
 ## API & Documentation
 
-The API documentation can be found at [APIdoc](https://quobly-sw.github.io/SpinPulse/) and provides a detailed description of the **`SpinPulse`** package architecture, including its core modules, classes and functions.
+The API documentation can be found at [APIdoc](https://spinpulse.quobly.io/) and provides a detailed description of the **`SpinPulse`** package architecture, including its core modules, classes and functions.
 
 Detailed information on our model and the code structure is presented in our [publication](https://arxiv.org/abs/2601.10435)
 
