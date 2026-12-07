@@ -114,5 +114,5 @@ Tutorials <customapi/tutorials/index_simple>
 
 API Reference <autoapi/spin_pulse/index>
 
-Github <https://github.com/quobly-sw/SpinPulse>
+Github <https://github.com/Quobly/SpinPulse>
 ```

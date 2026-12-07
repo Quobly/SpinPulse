@@ -1,4 +1,4 @@
-<img src="https://github.com/quobly-sw/SpinPulse/raw/main/assets/SpinPulse.png" width=200>
+<img src="https://github.com/Quobly/SpinPulse/raw/main/assets/SpinPulse.png" width=200>
 
 [![Doc](https://img.shields.io/badge/Doc-dev-green.svg)](https://quobly-sw.github.io/SpinPulse)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
@@ -11,7 +11,7 @@ This enables realistic simulations of native gates and noise-accurate quantum ci
 
 This code is licensed under the Apache License, Version 2.0.
 
-<img src="https://github.com/quobly-sw/SpinPulse/raw/main/docs/source/customapi/figures/global_fig.png">
+<img src="https://github.com/Quobly/SpinPulse/raw/main/docs/source/customapi/figures/global_fig.png">
 
 
 ## Installation

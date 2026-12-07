@@ -59,8 +59,8 @@
   ]
 
   [project.urls]
-    homepage   = "https://github.com/quobly-sw/SpinPulse"
-    repository = "https://github.com/quobly-sw/SpinPulse"
+    homepage   = "https://github.com/Quobly/SpinPulse"
+    repository = "https://github.com/Quobly/SpinPulse"
 
 [dependency-groups]
   examples = [
