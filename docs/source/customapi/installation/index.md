@@ -19,7 +19,7 @@ Need to see with Matthieu and sortware team for conda installation.
 
 ```bash
     git clone https://github.com/Quobly/SpinPulse.git
-    cd spin-pulse
+    cd SpinPulse
     pip install .
 ```
 
